@@ -1,0 +1,45 @@
+[0m13:02:25.759982 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA317F52B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA30C01BB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA3045F770>]}
+
+
+============================== 13:02:25.781207 | f70006fc-42d5-452f-9deb-c33b3395e7fc ==============================
+[0m13:02:25.781207 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:02:25.781207 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\swapi\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt init bank_analytics', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:02:25.836228 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\swapi\.dbt
+[0m13:02:25.836228 [debug] [MainThread]: Starter project path: D:\Swapil2\LEARNING\DBT\dbt-env\Lib\site-packages\dbt\include\starter_project
+[0m13:02:25.902642 [info ] [MainThread]: 
+Your new dbt project "bank_analytics" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m13:02:25.902642 [info ] [MainThread]: Setting up your profile.
+[0m13:02:30.792818 [info ] [MainThread]: Profile bank_analytics written to C:\Users\swapi\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m13:02:30.807671 [debug] [MainThread]: Command `dbt init` succeeded at 13:02:30.807671 after 5.34 seconds
+[0m13:02:30.807671 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA30CAE840>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA30CAE7B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001DA30CAFCE0>]}
+[0m13:02:30.807671 [debug] [MainThread]: Flushing usage events
+[0m13:02:32.405281 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:13:26.548772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D914F800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D9CECD40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D95BDF40>]}
+
+
+============================== 13:13:26.564749 | 5ca103fc-9047-4918-8b07-e99d5809782f ==============================
+[0m13:13:26.564749 [info ] [MainThread]: Running with dbt=1.11.6
+[0m13:13:26.565479 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\swapi\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'invocation_command': 'dbt run', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:13:26.567670 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path D:\Swapil2\LEARNING\DBT\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:13:26.567670 [debug] [MainThread]: Command `dbt run` failed at 13:13:26.567670 after 0.34 seconds
+[0m13:13:26.567670 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D9B3F020>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D914F800>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001B9D9DFBCB0>]}
+[0m13:13:26.567670 [debug] [MainThread]: Flushing usage events
+[0m13:13:28.249140 [debug] [MainThread]: An error was encountered while trying to flush usage events
