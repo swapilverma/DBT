@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Raw customer data staging table"
+    columns:
+      - name: customer_id
+        description: "Primary key for customers"
+        tests:
+          - unique
+          - not_null
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['Active', 'Inactive']
+
+  - name: stg_transactions
+    description: "Raw transaction data staging table"
+    columns:
+      - name: tx_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        tests:
+          - not_null
+          # This ensures every transaction belongs to a valid customer!
+          - relationships:
+              to: ref('stg_customers')
+              field: customer_id
